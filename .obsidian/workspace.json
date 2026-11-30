@@ -42,7 +42,7 @@
               "type": "markdown",
               "state": {
                 "file": "SDS-PAGE Protocol.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
@@ -272,7 +272,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "bbf410ecda1cd0b6",
+  "active": "007711dba3b8effd",
   "lastOpenFiles": [
     "HarrisLab/NblB/Onboarding and Experimental version 2.md",
     "SDS-PAGE Protocol.md",

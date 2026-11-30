@@ -97,7 +97,9 @@ The supplied molecular-weight reference values may be approximate in Bis-Tris/MO
 
 ### 5.1. Recommended starting preparation
 
-Prepare 20 µL per sample.
+Measure sample concentration (proteine concentration 280 nm)
+
+Prepare 20 µL per sample. (dependes on protein concentration, final volume should be 20 uL, its a good idea to calibrate the page in terms on concentration and signal. (recomend 0.25 microgram.militer final mass 1.5 micrograms and it depends on the volume (20 ul)
 
 |Reagent|Volume|
 |---|---|
@@ -128,7 +130,7 @@ For smaller samples, the same 3:1 volume ratio applies.
     
 6. Close tubes securely.
     
-7. Heat at **70 °C for 10 minutes** as an initial working condition.
+7. Heat at **70 °C for 10 minutes** as an initial working condition - 80 to 95 (can be optimized)
     
 8. Allow tubes to cool before opening.
     
@@ -175,6 +177,7 @@ Perform handling of β-mercaptoethanol-containing buffer in a chemical fume hood
 **Critical:** The inner chamber must remain sealed and filled during electrophoresis.
 
 ## 7. Sample loading
+depends on conctration (the volume you can put is 20 um ) (jenias goldstandard is 0.25 um/ml in 7 microliters)
 
 1. Prepare and document a lane-loading map.
     
@@ -199,13 +202,13 @@ Avoid protein overloading, which can produce distorted or smeared bands.
 
 **Conditions for mPAGE 4–12% Bis-Tris with MOPS SDS buffer**
 
-|Parameter|Setting|
-|---|---|
-|Mode|Constant voltage|
-|Voltage|200 V|
-|Typical run time|Approximately 36 min|
-|Running buffer|1× mPAGE MOPS SDS|
-|Endpoint|Tracking dye approximately 2 mm above gel bottom|
+| Parameter        | Setting                                          |
+| ---------------- | ------------------------------------------------ |
+| Mode             | Constant voltage                                 |
+| Voltage          | 200 V (150 volts aprox 35 min)                   |
+| Typical run time | Approximately 36 min                             |
+| Running buffer   | 1× mPAGE MOPS SDS                                |
+| Endpoint         | Tracking dye approximately 2 mm above gel bottom |
 
 These settings follow the Quick Start Guide supplied with the laboratory's gel box.
 
