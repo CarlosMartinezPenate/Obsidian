@@ -129,9 +129,9 @@ For Chapter 2, treatment-dependent band shifts or loss of larger bands may suppo
 
 Mass photometry detects light scattered by individual particles as they interact with a glass–solution interface. The measured intensity contains interference between a reference field Er and a particle-scattered field Es:
 
-\[
-I=|E_r+E_s|^2=|E_r|^2+|E_s|^2+2\operatorname{Re}(E_rE_s^*).
-\]
+$$
+I=|E_r+E_s|^2=|E_r|^2+|E_s|^2+2\operatorname{Re}(E_rE_s^*)
+$$
 
 For weak scatterers, the interference term makes small scattering signals detectable. Under calibrated conditions, scattering contrast is approximately proportional to protein mass. Event detection in recorded images produces contrast distributions that are converted to mass distributions using standards. The Refeyn TwoMP therefore measures a calibrated optical observable, rather than directly weighing freely diffusing molecules. [14]
 
