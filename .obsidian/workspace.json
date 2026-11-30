@@ -27,12 +27,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Research_Proposal_Integrated_Draft_2026-11-04 (1).md",
+                "file": "HarrisLab/NblB/Onboarding and Experimental version 2.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Research_Proposal_Integrated_Draft_2026-11-04 (1)"
+              "title": "Onboarding and Experimental version 2"
+            }
+          },
+          {
+            "id": "007711dba3b8effd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "SDS-PAGE Protocol.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "SDS-PAGE Protocol"
             }
           },
           {
@@ -92,7 +106,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -126,7 +140,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "SDS-page",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -147,7 +161,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -229,7 +244,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Research_Proposal_Integrated_Draft_2026-11-04 (1).md",
+                "file": "SDS-PAGE Protocol.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -257,12 +272,15 @@
       "bases:Create new base": false
     }
   },
-  "active": "64600e5180f044a9",
+  "active": "bbf410ecda1cd0b6",
   "lastOpenFiles": [
+    "HarrisLab/NblB/Onboarding and Experimental version 2.md",
+    "SDS-PAGE Protocol.md",
+    "Regulated Molecular States of Photosynthetic Antennae AcclimatoryRemodeling of Dinoflagellate acpPC and Controlled Disassembly of the*Acaryochloris marina* Phycobilisome v3.2.md",
     "Research_Proposal_Methodological_Foundations_2026-11-17.md",
+    "Research_Proposal_Integrated_Draft_2026-11-04 (1).md",
     "Molecular Organization and Remodeling of Photosynthetic AntennaSystems v1.0.md",
     "HarrisLab/Notebook HarrisLab.md",
-    "Research_Proposal_Integrated_Draft_2026-11-04 (1).md",
     "Tris-HCl_Buffer_Calculator.md",
     "RP-HL-CH1.0.md",
     "Whole-Cell Spectral Phenotypes Across Five Symbiodiniaceae Strains.md",
@@ -274,7 +292,6 @@
     "HarrisLab/Protocols/Recipes/F2 Medium Preparation.md",
     "Regulated Molecular States of Photosynthetic Antennae  Acclimatory Remodeling of Dinoflagellate acpPC and Controlled Disassembly of the _Acaryochloris marina_ Phycobilisome.md",
     "RP-HL - Introduction V.1.md",
-    "Regulated Molecular States of Photosynthetic Antennae AcclimatoryRemodeling of Dinoflagellate acpPC and Controlled Disassembly of the*Acaryochloris marina* Phycobilisome v3.2.md",
     "Regulated Molecular States of Photosynthetic Antennae -  Acclimatory Remodeling of Dinoflagellate acpPC and Controlled Disassembly of the Acaryochloris marina Phycobilisome v3.1.md",
     "Molecular Organization and Remodeling of Photosynthetic AntennaSystems 2.0.md",
     "2026-11-03.md",
@@ -284,8 +301,6 @@
     "HarrisLab/Protocols/Glycerol Stock Preparation and Flash Freezing Workflow.md",
     "Untitled 2.md",
     "Research Proposal v 0.1.md",
-    "Sources/xiang2013.md",
-    "HarrisLab/Protocols/TingTing's Culturing Symbiodinium protocol notes.md",
     "Research Proposal",
     "Pasted image 20260707125836.png",
     "publish-protocols.yml",

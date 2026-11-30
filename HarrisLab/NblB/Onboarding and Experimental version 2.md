@@ -732,7 +732,7 @@ Then only expand if needed.
 3. Let the complex equilibrate
 4. Run a no-crosslink control
 5. Run a low, medium, high cross-linker series
-6. Check on SDS-PAGE first
+6. Check on x`SDS-PAGE first
 7. Only then submit the best condition for MS prep
 
 ### Important variables to test
