@@ -41,9 +41,6 @@ s4_harvest_date:
 > [!info] Dynamic production plan
 > All production parameters are controlled through the Properties section.
 > Modify the properties to update the calculated production plan.
-> Ratios are expressed as decimal fractions.
-> For example, 0.15 represents 15%.
->
 > Generated tables represent planned values, not measurements.
 
 ---
