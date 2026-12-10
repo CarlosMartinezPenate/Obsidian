@@ -80,13 +80,13 @@ S2 (~1 L)
 
 # Strains
 
-| Code | Species | S3 target |
-|---|---|---:|
-| SSA01 | *Symbiodinium linucheae* | 3 L |
-| SSA02 | *Symbiodinium necroappetens* | 3 L |
-| SSA03 | *Symbiodinium pilosum* | 3 L |
-| SSB01 | *Breviolum minutum* | 3 L |
-| SSE01 | *Effrenium voratum* | 3 L |
+| Code  | Species                      | S3 target |
+| ----- | ---------------------------- | --------: |
+| SSA01 | *Symbiodinium linucheae*     |       3 L |
+| SSA02 | *Symbiodinium necroappetens* |       3 L |
+| SSA03 | *Symbiodinium pilosum*       |       3 L |
+| SSB01 | *Breviolum minutum*          |       3 L |
+| SSE01 | *Effrenium voratum*          |       3 L |
 
 ---
 

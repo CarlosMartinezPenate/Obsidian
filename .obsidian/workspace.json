@@ -41,12 +41,40 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SDS-PAGE Protocol.md",
+                "file": "SDS-PAGE ProtocolUntitled 1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "SDS-PAGE Protocol"
+              "title": "SDS-PAGE ProtocolUntitled 1"
+            }
+          },
+          {
+            "id": "04ca2b6385de2815",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Dino S3 Biomass Scale-Up Plan.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Dino S3 Biomass Scale-Up Plan"
+            }
+          },
+          {
+            "id": "bcd16791661a8a7a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "S4 Scale-up Plan.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "S4 Scale-up Plan"
             }
           },
           {
@@ -106,7 +134,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -140,11 +168,11 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "SDS-page",
+                "query": "S3",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
-                "extraContext": false,
+                "extraContext": true,
                 "sortOrder": "byModifiedTime"
               },
               "icon": "lucide-search",
@@ -272,15 +300,23 @@
       "bases:Create new base": false
     }
   },
-  "active": "007711dba3b8effd",
+  "active": "bcd16791661a8a7a",
   "lastOpenFiles": [
+    "Untitled 1.md",
+    "Questions for Jenia about SDs - page.md",
+    "Dino S3 Biomass Scale-Up Plan.md",
+    "S4 Scale-up Plan.md",
+    "HarrisLab/Notebook HarrisLab.md",
+    "SDS-PAGE ProtocolUntitled 1.md",
+    "Candidate Research Questions.md",
+    "Sources/reynolds2008.md",
+    "reynolds2008/image-4-x39-y380.png",
+    "reynolds2008",
     "HarrisLab/NblB/Onboarding and Experimental version 2.md",
-    "SDS-PAGE Protocol.md",
     "Regulated Molecular States of Photosynthetic Antennae AcclimatoryRemodeling of Dinoflagellate acpPC and Controlled Disassembly of the*Acaryochloris marina* Phycobilisome v3.2.md",
     "Research_Proposal_Methodological_Foundations_2026-11-17.md",
     "Research_Proposal_Integrated_Draft_2026-11-04 (1).md",
     "Molecular Organization and Remodeling of Photosynthetic AntennaSystems v1.0.md",
-    "HarrisLab/Notebook HarrisLab.md",
     "Tris-HCl_Buffer_Calculator.md",
     "RP-HL-CH1.0.md",
     "Whole-Cell Spectral Phenotypes Across Five Symbiodiniaceae Strains.md",
@@ -294,13 +330,7 @@
     "RP-HL - Introduction V.1.md",
     "Regulated Molecular States of Photosynthetic Antennae -  Acclimatory Remodeling of Dinoflagellate acpPC and Controlled Disassembly of the Acaryochloris marina Phycobilisome v3.1.md",
     "Molecular Organization and Remodeling of Photosynthetic AntennaSystems 2.0.md",
-    "2026-11-03.md",
     "Untitled.canvas",
-    "Dinoflagellate Culture Observation Sheet.md",
-    "M2 — Maintenance 2 Establishment.md",
-    "HarrisLab/Protocols/Glycerol Stock Preparation and Flash Freezing Workflow.md",
-    "Untitled 2.md",
-    "Research Proposal v 0.1.md",
     "Research Proposal",
     "Pasted image 20260707125836.png",
     "publish-protocols.yml",
@@ -318,9 +348,7 @@
     "Pasted Images/Pasted image 20260305144318.png",
     "Pasted Images/Pasted image 20260311162409.png",
     "Pasted Images",
-    "Pasted Images/Pasted image 20260520141943.png",
     "HarrisLab/Protocols",
-    "HarrisLab",
     "Untitled.canvas 17-01-44-734.canvas",
     "Untitled 1.canvas 23-48-01-382.canvas",
     "Untitled.canvas 20-36-54-901.canvas",
