@@ -47,9 +47,7 @@ s4_harvest_date:
 
 # Goal
 
-Establish a strain-specific production generation of Symbiodiniaceae for preparative biochemical and structural characterization.
-
-Unlike previous production generations, biomass production will focus on one strain at a time.
+Establish a strain-specific production generation of Symbiodiniaceae for preparative biochemical and structural characterization. Biomass production will focus on one strain at a time.
 
 The primary downstream applications are:
 
