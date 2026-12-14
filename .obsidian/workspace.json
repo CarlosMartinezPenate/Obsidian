@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "S4 Scale-up Plan.md",
+                "file": "HarrisLab/Notebook HarrisLab.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "S4 Scale-up Plan"
+              "title": "Notebook HarrisLab"
             }
           },
           {
@@ -168,7 +168,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "S3",
+                "query": "Labnotebo",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -300,12 +300,18 @@
       "bases:Create new base": false
     }
   },
-  "active": "bcd16791661a8a7a",
+  "active": "bbf410ecda1cd0b6",
   "lastOpenFiles": [
+    "Untitled 2.md",
+    "Untitled 1.canvas",
+    "Labnotebook_raw.md",
+    "S4 Scale-up Plan.md",
+    "Tris-HCl_Buffer_Calculator.md",
+    "HarrisLab/Protocols/Recipes/ASW recipe.md",
+    "HarrisLab/Protocols/Recipes/F2 Medium Preparation.md",
     "Untitled 1.md",
     "Questions for Jenia about SDs - page.md",
     "Dino S3 Biomass Scale-Up Plan.md",
-    "S4 Scale-up Plan.md",
     "HarrisLab/Notebook HarrisLab.md",
     "SDS-PAGE ProtocolUntitled 1.md",
     "Candidate Research Questions.md",
@@ -317,19 +323,14 @@
     "Research_Proposal_Methodological_Foundations_2026-11-17.md",
     "Research_Proposal_Integrated_Draft_2026-11-04 (1).md",
     "Molecular Organization and Remodeling of Photosynthetic AntennaSystems v1.0.md",
-    "Tris-HCl_Buffer_Calculator.md",
     "RP-HL-CH1.0.md",
     "Whole-Cell Spectral Phenotypes Across Five Symbiodiniaceae Strains.md",
     "HarrisLab/Protocols/Potassium Phosphate Buffer Calculator.md",
     "Tricine–KCl Extraction Buffer Calculator.md",
     "Fog Staining Pilot.md",
     "HarrisLab/Protocols/Calcofluor White Staining Solution recipe.md",
-    "HarrisLab/Protocols/Recipes/ASW recipe.md",
-    "HarrisLab/Protocols/Recipes/F2 Medium Preparation.md",
     "Regulated Molecular States of Photosynthetic Antennae  Acclimatory Remodeling of Dinoflagellate acpPC and Controlled Disassembly of the _Acaryochloris marina_ Phycobilisome.md",
     "RP-HL - Introduction V.1.md",
-    "Regulated Molecular States of Photosynthetic Antennae -  Acclimatory Remodeling of Dinoflagellate acpPC and Controlled Disassembly of the Acaryochloris marina Phycobilisome v3.1.md",
-    "Molecular Organization and Remodeling of Photosynthetic AntennaSystems 2.0.md",
     "Untitled.canvas",
     "Research Proposal",
     "Pasted image 20260707125836.png",
@@ -351,7 +352,6 @@
     "HarrisLab/Protocols",
     "Untitled.canvas 17-01-44-734.canvas",
     "Untitled 1.canvas 23-48-01-382.canvas",
-    "Untitled.canvas 20-36-54-901.canvas",
-    "Untitled 1.canvas"
+    "Untitled.canvas 20-36-54-901.canvas"
   ]
 }
