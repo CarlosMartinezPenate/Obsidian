@@ -4,11 +4,11 @@ Sousing this MD as a source for later doing the Motorwork of refining it
  and adding it to the main file
 
 # 13/12/2026
-Established the S4 group Only for SSA02, took The initial  OD75. volume 5 liters x5, Parent is S3, Photoperiod1 05 umol m2Is
+Established the S4 group Only for SSA02, took The initial  OD75. volume 5 liters x5, Parent is S3, photoperiod 12:12, intensity 105 umol/m2s
 # 14/12/2026 
 
 # 15/11/2026
-# 17/11/26
+M is 105 # 17/11/26
 Iused tubes 7 - and 8 for a pilot PCP extraction took the tube outof the -80°C freezer to thaw I at 9:30
 . Resuspended in 2 ml
 
@@ -21,6 +21,12 @@ M3 group was Established With  250 volume lightSetting was also ramped up to 103
 Approximately 300 mL were harvested in 8x50 mL Falcons,Each With 37.5mL
 Iused the F15-8x50 cy rotor, Centrifuged for 10 min@10000Gs,Resuspended The Pellets with 5ml ASW to get A 40 milliliter pellet, (By collectingThe in 8 falcons to one )
 Centrifuged again, And StoredI thepellet @-80°C.
+
+# 30/11/26
+## experimental group
+
+E1 Light intensity Changed to 43 umol/m2.s 
+
 # 7/12/26
 ## Transformation pilot
  competent cells where extracted from the -80° freezer and put on ice for 30 min.
