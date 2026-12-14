@@ -10,3 +10,4 @@ Established the M4 group Only for SSA02, took The initial  OD75
 # 15/11/2026
 # 17/11/26
 Iused tubes 7 - and 8 for a pilot PCP extraction took the tube outof the -80°C freezer to thaw I at 9:30
+. Resuspended in 2 ml
