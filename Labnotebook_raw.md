@@ -13,7 +13,14 @@ Iused tubes 7 - and 8 for a pilot PCP extraction took the tube outof the -80°C 
 . Resuspended in 2 ml
 
 # 22/11/26
+M3 group was Established With  250 volume lightSetting was also ramped up to 103. 
 
+# 26/11/26
+## SSA03_52 Harvest
+
+Approximately 300 mL were harvested in 8x50 mL Falcons,Each With 37.5mL
+Iused the F15-8x50 cy rotor, Centrifuged for 10 min@10000Gs,Resuspended The Pellets with 5ml ASW to get A 40 milliliter pellet, (By collectingThe in 8 falcons to one )
+Centrifuged again
 # 7/12/26
 ## Transformation pilot
  competent cells where extracted from the -80° freezer and put on ice for 30 min.
