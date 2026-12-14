@@ -1,10 +1,10 @@
 Apparently it is easier to write Volumehere in obsidian.
-Sousing this MD as a source for later doing the work of refining it
+Sousing this MD as a source for later doing the Motorwork of refining it
 
  and adding it to the main file
 
 # 13/12/2026
-Established the S4 group Only for SSA02, took The initial  OD75. volume 5 liters x5, Parent is S3
+Established the S4 group Only for SSA02, took The initial  OD75. volume 5 liters x5, Parent is S3, Photoperiod1 05 umol m2Is
 # 14/12/2026 
 
 # 15/11/2026
@@ -20,7 +20,7 @@ M3 group was Established With  250 volume lightSetting was also ramped up to 103
 
 Approximately 300 mL were harvested in 8x50 mL Falcons,Each With 37.5mL
 Iused the F15-8x50 cy rotor, Centrifuged for 10 min@10000Gs,Resuspended The Pellets with 5ml ASW to get A 40 milliliter pellet, (By collectingThe in 8 falcons to one )
-Centrifuged again
+Centrifuged again, And StoredI thepellet @-80°C.
 # 7/12/26
 ## Transformation pilot
  competent cells where extracted from the -80° freezer and put on ice for 30 min.
@@ -31,6 +31,7 @@ Heath-shock was 45 sec @ 42°C ,then on + S minutes on ice
 It was then Transfered to 500 microliter of warm LB for 1 hour.
 Transferred again to  a plate.
 
-
+# 10/12/26
+Harvested SSA01_S2, pellet Is 1.07 g I used 8500 Gs this time seems to have worked well
 # 14/12/26
 
