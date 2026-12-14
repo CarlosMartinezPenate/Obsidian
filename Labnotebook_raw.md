@@ -41,3 +41,7 @@ Transferred again to  a plate.
 Harvested SSA01_S2, pellet Is 1.07 g I used 8500 Gs this time seems to have worked well
 # 14/12/26
 
+I took some lb from Moran, I will prepare a new starter for NblD plasmid. I will use a concentration of 50 micrograms per milliliter in 5 mL total  media
+
+4995 uL of sterile LB and 5 uL of KAN (50  mg/ml)
+Planned to be done by 3pm, indeed the starter was in the incubator @3pm
