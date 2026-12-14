@@ -25,7 +25,7 @@ Centrifuged again, And StoredI thepellet @-80°C.
 # 30/11/26
 ## experimental group
 
-E1 Light intensity Changed to 43 umol/m2.s 
+E1 Light intensity Changed to 
 
 # 7/12/26
 ## Transformation pilot
