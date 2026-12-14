@@ -11,3 +11,10 @@ Established the M4 group Only for SSA02, took The initial  OD75
 # 17/11/26
 Iused tubes 7 - and 8 for a pilot PCP extraction took the tube outof the -80°C freezer to thaw I at 9:30
 . Resuspended in 2 ml
+
+# 7/12/26
+## Transformation pilot
+ competent cells where extracted from the -80° freezer and put on ice for 30 min.
+50 microliter of competent cells where taken and 1 microliter of NbID plasmid was added, then put on ice for 30 minutes.
+
+Previously that plasmid was diluted according To manufacturer.
