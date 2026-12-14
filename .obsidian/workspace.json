@@ -70,7 +70,7 @@
               "type": "markdown",
               "state": {
                 "file": "HarrisLab/Notebook HarrisLab.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
@@ -168,7 +168,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Labnotebo",
+                "query": "Harris",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -300,11 +300,12 @@
       "bases:Create new base": false
     }
   },
-  "active": "bbf410ecda1cd0b6",
+  "active": "bcd16791661a8a7a",
   "lastOpenFiles": [
+    "Labnotebook_raw.md",
+    "HarrisLab/Notebook HarrisLab.md",
     "Untitled 2.md",
     "Untitled 1.canvas",
-    "Labnotebook_raw.md",
     "S4 Scale-up Plan.md",
     "Tris-HCl_Buffer_Calculator.md",
     "HarrisLab/Protocols/Recipes/ASW recipe.md",
@@ -312,7 +313,6 @@
     "Untitled 1.md",
     "Questions for Jenia about SDs - page.md",
     "Dino S3 Biomass Scale-Up Plan.md",
-    "HarrisLab/Notebook HarrisLab.md",
     "SDS-PAGE ProtocolUntitled 1.md",
     "Candidate Research Questions.md",
     "Sources/reynolds2008.md",
