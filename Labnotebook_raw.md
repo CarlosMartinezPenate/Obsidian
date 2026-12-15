@@ -55,3 +55,15 @@ Used the kit to get the plasmid, was stored in -20°C, results where good with D
 
 ![[image.jpg]]
 
+![[image 1.jpg]]
+
+# pipettes
+
+
+
+| Pippete | Calibrated |
+| ------- | ---------- |
+| P10     | No         |
+| P10     | No         |
+| P10     | No         |
+|         |            |
