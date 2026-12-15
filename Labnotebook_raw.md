@@ -60,10 +60,20 @@ Used the kit to get the plasmid, was stored in -20°C, results where good with D
 # pipettes
 
 
+### Carlos’ desk
 
-| Pippete | Calibrated |
-| ------- | ---------- |
-| P10     | No         |
-| P10     | No         |
-| P10     | No         |
-|         |            |
+| Pippete | Calibrated | Comments        |
+| ------- | ---------- | --------------- |
+| P10     | No         |                 |
+| P10     | No         |                 |
+| P10     | No         |                 |
+| P2      | 2016       | Due 291         |
+| P1000   | 2017       | Leaks, due 2018 |
+### Shira's desk
+
+| Pipette | Calibrated | Comments                  |
+| ------- | ---------- | ------------------------- |
+| P100    | 2024       | No due date               |
+| P10     | 2024       | No due date               |
+| P1000   | 2024       | Due 2025 (Barak stiker)   |
+| P20     | 2024       | Due 2025 (Avital sticker) |
