@@ -45,3 +45,13 @@ I took some lb from Moran, I will prepare a new starter for NblD plasmid. I will
 
 4995 uL of sterile LB and 5 uL of KAN (50  mg/ml)
 Planned to be done by 3pm, indeed the starter was in the incubator @3pm
+
+# 15/12/26
+
+## NblD miniprep 3 and 4
+
+Used the kit to get the plasmid, was stored in -20°C, results where good with DNA concentration close to 120 nanograms per microliter, it seems that making sure the lysis liquid reach the whole pellet by pippeting worked.
+## Growth 
+
+![[image.jpg]]
+
