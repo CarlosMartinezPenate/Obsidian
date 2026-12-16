@@ -62,13 +62,13 @@ Used the kit to get the plasmid, was stored in -20°C, results where good with D
 
 ### Carlos’ desk
 
-| Pippete | Calibrated | Comments        |
-| ------- | ---------- | --------------- |
-| P10     | No         |                 |
-| P10     | No         |                 |
-| P10     | No         |                 |
-| P2      | 2016       | Due 291         |
-| P1000   | 2017       | Leaks, due 2018 |
+| Pippete | Calibrated | Comments                 |
+| ------- | ---------- | ------------------------ |
+| P10     | No sticker | No name                  |
+| P10     | No sticker | Mayan sticker            |
+| P10     | No sticker | Mayan sticker            |
+| P2      | 2016       | Due 2018 (maaya name)    |
+| P1000   | 2017       | Leaks, due 2018, no name |
 ### Shira's desk
 
 | Pipette | Calibrated | Comments                  |
