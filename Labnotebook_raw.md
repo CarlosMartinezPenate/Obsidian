@@ -77,3 +77,7 @@ Used the kit to get the plasmid, was stored in -20°C, results where good with D
 | P10     | 2024       | No due date               |
 | P1000   | 2024       | Due 2025 (Barak stiker)   |
 | P20     | 2024       | Due 2025 (Avital sticker) |
+# 16/12/26
+## Expression transformation
+11:01 just added the plasmid I am intending to do a control sample so  one of the
+Vials I did not add plasmid. I used the #3 plasmid transformation for nbld added 500 ut of cells
