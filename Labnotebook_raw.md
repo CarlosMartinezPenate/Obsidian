@@ -81,3 +81,16 @@ Used the kit to get the plasmid, was stored in -20°C, results where good with D
 ## Expression transformation
 11:01 just added the plasmid I am intending to do a control sample so  one of the
 Vials I did not add plasmid. I used the #3 plasmid transformation for nbld added 500 ut of cells
+
+# 19/12/26
+## Expression transformation
+
+Around 14:00 I set the starters I set 2 starters, 1 with each of the plates, it seems I might have added too much liquidtotho plate, because the were many colonies and very close together - In the plate,
+I added kan (5 mL lb and 50.5 ul kan )
+
+## growth of Dinos
+
+Aø2 _S4 started to show the characteristics
+ Growth arround the rim the M3 group was also, apparently
+
+At the late exponential phase today with OD 750 close to 0.5
