@@ -78,6 +78,34 @@
             }
           },
           {
+            "id": "63fb140e26b4b50f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "SOP — DH5α Overnight Culture for Plasmid Amplification.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "SOP — DH5α Overnight Culture for Plasmid Amplification"
+            }
+          },
+          {
+            "id": "7c9b398939427282",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Dvirs Lesson on EM.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Dvirs Lesson on EM"
+            }
+          },
+          {
             "id": "e7d6b1c2e1967bc3",
             "type": "leaf",
             "state": {
@@ -134,7 +162,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -300,10 +328,12 @@
       "bases:Create new base": false
     }
   },
-  "active": "bcd16791661a8a7a",
+  "active": "7c9b398939427282",
   "lastOpenFiles": [
-    "Labnotebook_raw.md",
+    "SOP — DH5α Overnight Culture for Plasmid Amplification.md",
+    "Dvirs Lesson on EM.md",
     "HarrisLab/Notebook HarrisLab.md",
+    "Labnotebook_raw.md",
     "Untitled 2.md",
     "Untitled 1.canvas",
     "S4 Scale-up Plan.md",
@@ -329,8 +359,6 @@
     "Tricine–KCl Extraction Buffer Calculator.md",
     "Fog Staining Pilot.md",
     "HarrisLab/Protocols/Calcofluor White Staining Solution recipe.md",
-    "Regulated Molecular States of Photosynthetic Antennae  Acclimatory Remodeling of Dinoflagellate acpPC and Controlled Disassembly of the _Acaryochloris marina_ Phycobilisome.md",
-    "RP-HL - Introduction V.1.md",
     "Untitled.canvas",
     "Research Proposal",
     "Pasted image 20260707125836.png",
