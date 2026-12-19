@@ -25,7 +25,7 @@ Centrifuged again, And StoredI thepellet @-80°C.
 # 30/11/26
 ## experimental group
 
-E1 Light intensity Changed to 43 umol/m2.s 
+E1 Light intensity Changed to 
 
 # 7/12/26
 ## Transformation pilot
@@ -41,3 +41,56 @@ Transferred again to  a plate.
 Harvested SSA01_S2, pellet Is 1.07 g I used 8500 Gs this time seems to have worked well
 # 14/12/26
 
+I took some lb from Moran, I will prepare a new starter for NblD plasmid. I will use a concentration of 50 micrograms per milliliter in 5 mL total  media
+
+4995 uL of sterile LB and 5 uL of KAN (50  mg/ml)
+Planned to be done by 3pm, indeed the starter was in the incubator @3pm
+
+# 15/12/26
+
+## NblD miniprep 3 and 4
+
+Used the kit to get the plasmid, was stored in -20°C, results where good with DNA concentration close to 120 nanograms per microliter, it seems that making sure the lysis liquid reach the whole pellet by pippeting worked.
+## Growth 
+
+![[image.jpg]]
+
+![[image 1.jpg]]
+
+# pipettes
+
+
+### Carlos’ desk
+
+| Pippete | Calibrated | Comments                 |
+| ------- | ---------- | ------------------------ |
+| P10     | No sticker | No name                  |
+| P10     | No sticker | Mayan sticker            |
+| P10     | No sticker | Mayan sticker            |
+| P2      | 2016       | Due 2018 (maaya name)    |
+| P1000   | 2017       | Leaks, due 2018, no name |
+### Shira's desk
+
+| Pipette | Calibrated | Comments                  |
+| ------- | ---------- | ------------------------- |
+| P100    | 2024       | No due date               |
+| P10     | 2024       | No due date               |
+| P1000   | 2024       | Due 2025 (Barak stiker)   |
+| P20     | 2024       | Due 2025 (Avital sticker) |
+# 16/12/26
+## Expression transformation
+11:01 just added the plasmid I am intending to do a control sample so  one of the
+Vials I did not add plasmid. I used the #3 plasmid transformation for nbld added 500 ut of cells
+
+# 19/12/26
+## Expression transformation
+
+Around 14:00 I set the starters I set 2 starters, 1 with each of the plates, it seems I might have added too much liquidtotho plate, because the were many colonies and very close together - In the plate,
+I added kan (5 mL lb and 50.5 ul kan )
+
+## growth of Dinos
+
+Aø2 _S4 started to show the characteristics
+ Growth arround the rim the M3 group was also, apparently
+
+At the late exponential phase today with OD 750 close to 0.5
