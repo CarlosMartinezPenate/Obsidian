@@ -94,3 +94,5 @@ Aø2 _S4 started to show the characteristics
  Growth arround the rim the M3 group was also, apparently
 
 At the late exponential phase today with OD 750 close to 0.5
+
+# 20/12/2026
