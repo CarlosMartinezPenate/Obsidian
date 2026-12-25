@@ -97,12 +97,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Dvirs Lesson on EM.md",
-                "mode": "source",
+                "file": "Candidate Research Questions.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Dvirs Lesson on EM"
+              "title": "Candidate Research Questions"
             }
           },
           {
@@ -196,7 +196,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Harris",
+                "query": "candidate",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -330,8 +330,9 @@
   },
   "active": "7c9b398939427282",
   "lastOpenFiles": [
-    "SOP — DH5α Overnight Culture for Plasmid Amplification.md",
+    "Sources/kanazawa2014.md",
     "Dvirs Lesson on EM.md",
+    "SOP — DH5α Overnight Culture for Plasmid Amplification.md",
     "HarrisLab/Notebook HarrisLab.md",
     "Labnotebook_raw.md",
     "Untitled 2.md",
@@ -358,7 +359,6 @@
     "HarrisLab/Protocols/Potassium Phosphate Buffer Calculator.md",
     "Tricine–KCl Extraction Buffer Calculator.md",
     "Fog Staining Pilot.md",
-    "HarrisLab/Protocols/Calcofluor White Staining Solution recipe.md",
     "Untitled.canvas",
     "Research Proposal",
     "Pasted image 20260707125836.png",
