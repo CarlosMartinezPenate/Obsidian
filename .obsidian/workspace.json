@@ -97,12 +97,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Candidate Research Questions.md",
-                "mode": "preview",
+                "file": "Dino S4 Multi-Strain Scale-Up Plan.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Candidate Research Questions"
+              "title": "Dino S4 Multi-Strain Scale-Up Plan"
             }
           },
           {
@@ -181,7 +181,7 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "byCreatedTime",
+                "sortOrder": "byModifiedTime",
                 "autoReveal": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -196,7 +196,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "candidate",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -217,8 +217,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -330,6 +329,11 @@
   },
   "active": "7c9b398939427282",
   "lastOpenFiles": [
+    "S4 Scale-up Plan.md",
+    "Dino S4 Multi-Strain Scale-Up Plan.md",
+    "Dino S4 Multi-Strain Scale-Up Plan.md.d276f421-e201-428f-8d24-75d2b07d59e5.chatgptdownload",
+    "HarrisLab/Protocols/Recipes/F2 Medium Preparation.md",
+    "Candidate Research Questions.md",
     "Sources/kanazawa2014.md",
     "Dvirs Lesson on EM.md",
     "SOP — DH5α Overnight Culture for Plasmid Amplification.md",
@@ -337,15 +341,12 @@
     "Labnotebook_raw.md",
     "Untitled 2.md",
     "Untitled 1.canvas",
-    "S4 Scale-up Plan.md",
     "Tris-HCl_Buffer_Calculator.md",
     "HarrisLab/Protocols/Recipes/ASW recipe.md",
-    "HarrisLab/Protocols/Recipes/F2 Medium Preparation.md",
     "Untitled 1.md",
     "Questions for Jenia about SDs - page.md",
     "Dino S3 Biomass Scale-Up Plan.md",
     "SDS-PAGE ProtocolUntitled 1.md",
-    "Candidate Research Questions.md",
     "Sources/reynolds2008.md",
     "reynolds2008/image-4-x39-y380.png",
     "reynolds2008",
@@ -358,7 +359,6 @@
     "Whole-Cell Spectral Phenotypes Across Five Symbiodiniaceae Strains.md",
     "HarrisLab/Protocols/Potassium Phosphate Buffer Calculator.md",
     "Tricine–KCl Extraction Buffer Calculator.md",
-    "Fog Staining Pilot.md",
     "Untitled.canvas",
     "Research Proposal",
     "Pasted image 20260707125836.png",
@@ -377,7 +377,6 @@
     "Pasted Images/Pasted image 20260305144318.png",
     "Pasted Images/Pasted image 20260311162409.png",
     "Pasted Images",
-    "HarrisLab/Protocols",
     "Untitled.canvas 17-01-44-734.canvas",
     "Untitled 1.canvas 23-48-01-382.canvas",
     "Untitled.canvas 20-36-54-901.canvas"
