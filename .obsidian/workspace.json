@@ -85,7 +85,10 @@
               "state": {
                 "file": "SOP — DH5α Overnight Culture for Plasmid Amplification.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "SOP — DH5α Overnight Culture for Plasmid Amplification"
@@ -97,15 +100,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RP - Aims and enpoints.md",
-                "mode": "source",
-                "source": false,
+                "file": "Research_Proposal_Integrated_Draft_2026-12-30.md",
+                "mode": "preview",
+                "source": true,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "RP - Aims and enpoints"
+              "title": "Research_Proposal_Integrated_Draft_2026-12-30"
             }
           },
           {
@@ -116,7 +119,10 @@
               "state": {
                 "file": "Methods in the proposal.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Methods in the proposal"
@@ -130,7 +136,10 @@
               "state": {
                 "file": "RP - Aims and enpoints.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "RP - Aims and enpoints"
@@ -360,9 +369,11 @@
   },
   "active": "7c9b398939427282",
   "lastOpenFiles": [
-    "Methods in the proposal.md",
-    "RP - Aims and enpoints.md",
     "Research_Proposal_Methodological_Foundations_2026-12-28.md",
+    "Research_Proposal_Integrated_Draft_2026-12-30.md",
+    "RP - Aims and enpoints.md",
+    "Methods in the proposal.md",
+    "SOP — DH5α Overnight Culture for Plasmid Amplification.md",
     "Research_Proposal_Integrated_Draft_2026-12-28.md",
     "Dino S4 Multi-Strain Scale-Up Plan.md",
     "Research_Proposal_Integrated_Draft_2026-11-04 (1).md",
@@ -385,8 +396,6 @@
     "HarrisLab/Protocols/Recipes/F2 Medium Preparation.md",
     "Candidate Research Questions.md",
     "Dvirs Lesson on EM.md",
-    "SOP — DH5α Overnight Culture for Plasmid Amplification.md",
-    "HarrisLab/Notebook HarrisLab.md",
     "Untitled 1.canvas",
     "reynolds2008/image-4-x39-y380.png",
     "reynolds2008",
